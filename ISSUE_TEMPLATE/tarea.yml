@@ -1,0 +1,19 @@
+name: Tarea
+description: Algo por hacer en un proyecto del lab
+labels: []
+body:
+  - type: textarea
+    id: que
+    attributes:
+      label: Qué hay que hacer y por qué
+    validations: {required: true}
+  - type: textarea
+    id: hecho
+    attributes:
+      label: Cómo sabemos que está listo
+      description: Una medición, una foto, un comando que funciona.
+    validations: {required: true}
+  - type: textarea
+    id: riesgos
+    attributes:
+      label: Qué podría salir mal
