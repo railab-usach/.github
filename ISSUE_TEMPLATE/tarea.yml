@@ -2,16 +2,30 @@ name: Tarea
 description: Algo por hacer en un proyecto del lab
 labels: []
 body:
+  - type: markdown
+    attributes:
+      value: |
+        Cada tarea aporta a un hito de la hoja de ruta de su proyecto y cumple requisitos que se pueden comprobar ([InMoov](https://github.com/railab-usach/inmoov-cabeza/blob/main/docs/hoja-de-ruta.md) · [servidor](https://github.com/railab-usach/railab-servidor/blob/main/docs/hoja-de-ruta.md)).
+  - type: input
+    id: hito
+    attributes:
+      label: Hito y requisitos
+      placeholder: "SH1 · cumple RS-02"
   - type: textarea
     id: que
     attributes:
       label: Qué hay que hacer y por qué
     validations: {required: true}
   - type: textarea
+    id: recibe
+    attributes:
+      label: Qué recibes hecho y de qué depende
+      description: Lo que ya está listo para partir (otra tarea, un diagrama, un script).
+  - type: textarea
     id: hecho
     attributes:
       label: Cómo sabemos que está listo
-      description: Una medición, una foto, un comando que funciona.
+      description: Lista de casillas (- [ ] …) con una medición, una foto o un comando que funciona.
     validations: {required: true}
   - type: textarea
     id: riesgos

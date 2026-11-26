@@ -18,6 +18,7 @@ Somos un laboratorio **gestionado por estudiantes** que crea y difunde proyectos
 ## Cómo trabajamos
 - [Metodología del lab](https://github.com/railab-usach/railab-servidor/blob/main/docs/metodologia.md): niveles de participación, ferias y documentación.
 - [Tablero de tareas](https://github.com/orgs/railab-usach/projects/1): qué hay por hacer y quién está en qué.
+- Hojas de ruta, con los hitos y los requisitos de cada proyecto: [InMoov](https://github.com/railab-usach/inmoov-cabeza/blob/main/docs/hoja-de-ruta.md) · [servidor](https://github.com/railab-usach/railab-servidor/blob/main/docs/hoja-de-ruta.md).
 - [Cómo contribuir](https://github.com/railab-usach/.github/blob/main/CONTRIBUTING.md).
 
 ## Dónde hemos estado
